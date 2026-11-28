@@ -1,0 +1,34 @@
+{
+  "name": "Nachtisch",
+  "name_en": "Dessert",
+  "name_nl": "Nagerecht",
+  "order": 160,
+  "hidden": false,
+  "kind": "food",
+  "image": "/src/assets/images/categories/nachtisch/image.jpeg",
+  "note": "A, C, F, G, P",
+  "note_en": "A, C, F, G, P",
+  "note_nl": "A, C, F, G, P",
+  "dishes": [
+    {
+      "name": "Bananensplit",
+      "description": "Köstliches Vanilleeis und Bananenhälften, garniert mit Mandelsplittern, Schokosauce und Schlagobers.",
+      "image": "/src/assets/images/dishes/nachtisch/dishes/0/image.jpeg",
+      "price": "8,20",
+      "allergens": [
+        "A",
+        "C",
+        "G",
+        "H"
+      ],
+      "tags": [],
+      "recommended": true,
+      "soldOut": false,
+      "hidden": false,
+      "name_en": "Bananensplit",
+      "description_en": "Delicious vanilla ice cream and banana halves, garnished with almond flakes, chocolate sauce and whipped cream.",
+      "name_nl": "Bananensplit",
+      "description_nl": "Heerlijk vanille-ijs en bananenhelften, gegarneerd met amandelschaafsel, chocoladesaus en slagroom."
+    }
+  ]
+}
