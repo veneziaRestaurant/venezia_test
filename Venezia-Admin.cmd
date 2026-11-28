@@ -18,13 +18,18 @@ echo     VENEZIA  ^|  Admin
 echo   =============================================
 echo.
 
-rem --- Laeuft die Admin-Seite schon? Dann nur Browser oeffnen.
-curl -s -o nul -m 2 "%URL%" && (
+rem --- Laeuft die Admin-Seite schon? Nur wenn sie aus DIESEM Ordner stammt,
+rem     wird einfach der Browser geoeffnet. Ein Admin aus einem anderen Ordner
+rem     (z. B. Testprojekt) wird beendet, damit nichts im falschen Projekt landet.
+set "PORTSTATE=FREE"
+for /f "usebackq delims=" %%R in (`powershell -NoProfile -ExecutionPolicy Bypass -File "%~dp0scripts\admin-port.ps1" -Port 4321 -ProjectDir "%~dp0."`) do set "PORTSTATE=%%R"
+if "%PORTSTATE%"=="OURS" (
   echo   Admin laeuft bereits - Browser wird geoeffnet.
   start "" "%URL%"
   "%SystemRoot%\System32\timeout.exe" /t 3 /nobreak >nul
   exit /b 0
 )
+if "%PORTSTATE%"=="STOPPED" echo   Ein Admin aus einem anderen Ordner lief noch - wurde beendet.
 
 rem --- Node.js und Git pruefen, notfalls installieren
 call :need node OpenJS.NodeJS.LTS "Node.js" || goto :fail
