@@ -6,6 +6,7 @@
 type Slot = { day: string; open: string; close: string };
 interface SiteConfig {
   whatsapp: string;
+  stats?: string;
   restaurant: string;
   template: string;
   locale: string;
@@ -27,6 +28,26 @@ const $ = <T extends Element = HTMLElement>(sel: string, root: ParentNode = docu
 const $$ = <T extends Element = HTMLElement>(sel: string, root: ParentNode = document) => Array.from(root.querySelectorAll<T>(sel));
 const cfg: SiteConfig = JSON.parse($('#site-config')?.textContent || '{}');
 const DAYS = ['su', 'mo', 'tu', 'we', 'th', 'fr', 'sa'];
+
+/**
+ * Hängt eine ANONYME Statistik-Zeile an ein Google Sheet (über eine Apps-Script-WebApp).
+ * Bewusst OHNE Name/Telefon/Notiz – nur Datum, Uhrzeit, Gerichte, Summe.
+ * „Fire-and-forget“: kostet keine Wartezeit, überlebt den Wechsel zu WhatsApp,
+ * zeigt dem Gast nichts an und blockiert nie. Deaktiviert, wenn keine URL gesetzt ist.
+ */
+function logStat(type: string, data: { date: string; time: string; items: string; total: string }, hp: string) {
+  const url = cfg.stats;
+  if (!url || hp) return; // keine URL = aus; gefüllter Honeypot = Bot, ignorieren
+  try {
+    const body = JSON.stringify({ type, date: data.date, time: data.time, items: data.items, total: data.total, hp: '' });
+    const blob = new Blob([body], { type: 'text/plain;charset=UTF-8' }); // text/plain vermeidet CORS-Preflight
+    if (!(navigator.sendBeacon && navigator.sendBeacon(url, blob))) {
+      fetch(url, { method: 'POST', body, keepalive: true, mode: 'no-cors' }).catch(() => {});
+    }
+  } catch {
+    /* Statistik ist optional – ein Fehler darf den Bestell-/Reservierungsablauf nie stören */
+  }
+}
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ------------------------------------------------------------ Hell/Dunkel */
@@ -217,6 +238,8 @@ const closedMessage = (special?: { reason: string }, tooLate = false) =>
       .replaceAll('{date}', dateText)
       .replaceAll('{time}', String(data.get('time')))
       .replaceAll('{note}', note ? `📝 ${cfg.noteLabel}: ${note}\n` : '');
+    // Anonyme Statistik (ohne Name/Notiz/Personen) – stört den Ablauf nie
+    logStat('Reservierung', { date: dateText, time: String(data.get('time')), items: '', total: '' }, String(data.get('website') || ''));
     const url = `https://wa.me/${cfg.whatsapp}?text=${encodeURIComponent(text)}`;
     const win = window.open(url, '_blank', 'noopener');
     if (!win) location.href = url;
@@ -423,6 +446,9 @@ const closedMessage = (special?: { reason: string }, tooLate = false) =>
       .replaceAll('{date}', dateText)
       .replaceAll('{time}', time.value)
       .replaceAll('{note}', note ? `📝 ${cfg.noteLabel}: ${note}\n` : '');
+    // Anonyme Statistik (ohne Name/Notiz) – einzeilige Positionsliste
+    const itemsFlat = lines.map((l) => `${l.qty}× ${l.nameDe}${l.size ? ` (${l.size})` : ''}`).join(', ');
+    logStat('Bestellung', { date: dateText, time: time.value, items: itemsFlat, total: money.format(total()) }, String(data.get('website') || ''));
     const url = `https://wa.me/${cfg.whatsapp}?text=${encodeURIComponent(text)}`;
     const win = window.open(url, '_blank', 'noopener');
     if (!win) location.href = url;

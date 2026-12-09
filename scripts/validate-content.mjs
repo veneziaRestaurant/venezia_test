@@ -30,6 +30,8 @@ if (site) {
     errors.push(`site.json: "whatsapp" muss nur aus Ziffern bestehen, mit Ländervorwahl, ohne + (z. B. 436641234567). Aktuell: "${site.whatsapp}"`);
   if (/^4366400000|^43664000000/.test(site.whatsapp)) warnings.push('site.json: WhatsApp-Nummer ist noch der Platzhalter.');
   if (!/^https?:\/\//.test(site.url ?? '')) errors.push('site.json: "url" muss mit https:// beginnen.');
+  if (site.statsUrl && !/^https:\/\/script\.google\.com\/.*\/exec$/.test(site.statsUrl))
+    warnings.push('site.json: "statsUrl" sollte die Google-Apps-Script-Adresse sein (https://script.google.com/.../exec) oder leer bleiben.');
   for (const h of site.openingHours ?? []) {
     if (!TIME.test(h.open) || !TIME.test(h.close)) errors.push(`site.json: Öffnungszeit "${h.day} ${h.open}–${h.close}" bitte im Format HH:MM.`);
   }

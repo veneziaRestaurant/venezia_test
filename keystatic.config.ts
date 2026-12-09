@@ -159,6 +159,11 @@ export default config({
         email: fields.text({ label: 'البريد الإلكتروني (لصفحة Impressum)' }),
         googleMapsUrl: fields.url({ label: 'رابط خرائط Google (الاتجاهات)', description: 'فارغ = يُنشأ من العنوان' }),
         googleReviewUrl: fields.url({ label: 'رابط „قيّمنا على Google"' }),
+        statsUrl: fields.text({
+          label: '📊 جدول الإحصائيات (رابط Google Apps Script)',
+          description:
+            'اختياري. الصق رابط تطبيق Google Apps Script المنتهي بـ /exec لتسجيل سطر مجهول الهوية (التاريخ، الوقت، الأطباق، المجموع) لكل حجز/طلب. فارغ = إيقاف. لا يتم إرسال الاسم أو الهاتف أو الملاحظة.',
+        }),
         instagram: fields.url({ label: 'Instagram (اختياري)' }),
         facebook: fields.url({ label: 'Facebook (اختياري)' }),
         timezone: fields.text({ label: 'المنطقة الزمنية', defaultValue: 'Europe/Vienna' }),

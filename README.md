@@ -77,6 +77,13 @@ und richtet fehlende Programme selbst ein. Für Entwickler geht weiterhin `npm r
 Admin → **Restaurant-Daten**, oder direkt `src/content/site.json`. Die WhatsApp-Nummer steht
 **nur dort** (`"whatsapp": "436641234567"`: Ländervorwahl, ohne `+`, ohne Leerzeichen).
 
+### Statistik-Tabelle einrichten (einmalig, optional)
+Jede Reservierung/Bestellung schreibt dann eine **anonyme** Zeile (Datum, Uhrzeit, Gerichte, Summe – **ohne** Name/Telefon/Notiz) in ein Google Sheet.
+1. Google Sheet anlegen, Tab 1 mit Kopfzeile: `Empfangen | Typ | Datum | Uhrzeit | Gerichte | Summe`.
+2. **Erweiterungen → Apps Script**, Inhalt durch die Vorlage aus `docs/stats-sheet.gs` ersetzen, speichern.
+3. **Bereitstellen → Als Web-App**: „Ausführen als: ich", „Zugriff: Jede:r mit Google-Konto"? → **„Jeder"** wählen, `.../exec`-URL kopieren.
+4. Im Admin unter **📊 Statistik-Tabelle** einfügen (oder `"statsUrl"` in `site.json`) und veröffentlichen. Feld leer lassen = Statistik aus.
+
 ---
 
 ## Analyse: Referenz & PDF

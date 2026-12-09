@@ -48,6 +48,7 @@ const config = {
         <p class="pay-note"><span aria-hidden="true">💶</span> {t('order.payNote')}</p>
 
         <form class="order-form" data-order-form novalidate>
+          <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" data-hp class="hp-field" />
           <fieldset class="mode-switch">
             <legend class="sr-only">{t('order.pickup')} / {t('order.dineIn')}</legend>
             <label><input type="radio" name="mode" value="pickup" checked /><span><span aria-hidden="true">🛍️</span> {t('order.pickup')}</span></label>
