@@ -62,7 +62,7 @@
       "description_cs": "Krémová vanilková zmrzlina protkaná jemnými křupavými plátky."
     },
     {
-      "name": "Heisse Liebe",
+      "name": "Heiße Liebe",
       "description": "Köstliches Vanilleeis, übergossen mit warmen, marinierten Himbeeren und mit Schlagobers vollendet.",
       "image": "/src/assets/images/dishes/nachtisch/dishes/2/image.jpeg",
       "price": "8,90",
@@ -78,14 +78,14 @@
       "recommended": false,
       "soldOut": false,
       "hidden": false,
-      "name_en": "Heisse Liebe",
+      "name_en": "Heiße Liebe (Hot Raspberries)",
       "description_en": "Delicious vanilla ice cream topped with warm, marinated raspberries and finished with whipped cream.",
-      "name_nl": "Heisse Liebe",
-      "name_pl": "Heisse Liebe",
-      "name_cs": "Heisse Liebe",
+      "name_nl": "Heiße Liebe (warme frambozen)",
+      "name_pl": "Heiße Liebe (gorące maliny)",
+      "name_cs": "Heiße Liebe (horké maliny)",
       "description_nl": "Heerlijk vanille-ijs overgoten met warme, gemarineerde frambozen en afgewerkt met slagroom.",
-      "description_pl": "Pyszne lody waniliowe polane ciepłymi, marynowanymi malinami i wykończone bitą śmietaną.",
-      "description_cs": "Lahodná vanilková zmrzlina přelitá teplými marinovanými malinami a zakončená šlehačkou."
+      "description_pl": "Pyszne lody waniliowe polane ciepłymi, marynowanymi malinami, z bitą śmietaną.",
+      "description_cs": "Lahodná vanilková zmrzlina přelitá teplými marinovanými malinami a dozdobená šlehačkou."
     },
     {
       "name": "Kaiserschmarrn",
@@ -193,7 +193,7 @@
     },
     {
       "name": "Apfelstrudel mit Vanilleeis",
-      "description": "Köstlicher Apfelstrudel mit cremigem Vanilleeis kombiniert – eine echte Gaumenfreude.",
+      "description": "Köstlicher Apfelstrudel mit cremigem Vanilleeis – eine echte Gaumenfreude.",
       "image": "/src/assets/images/dishes/nachtisch/dishes/7/image.jpeg",
       "price": "7,20",
       "allergens": [
@@ -209,13 +209,13 @@
       "soldOut": false,
       "hidden": false,
       "name_en": "Apple Strudel with Vanilla Ice Cream",
-      "description_en": "Delicious apple strudel combined with creamy vanilla ice cream – a true treat.",
+      "description_en": "Delicious apple strudel with creamy vanilla ice cream – a real treat.",
       "name_nl": "Appelstrudel met vanille-ijs",
       "name_pl": "Strudel jabłkowy z lodami waniliowymi",
       "name_cs": "Jablečný štrúdl s vanilkovou zmrzlinou",
-      "description_nl": "Heerlijke appelstrudel gecombineerd met romig vanille-ijs – een waar genot.",
-      "description_cs": "Lahodný jablečný štrúdl v kombinaci s krémovou vanilkovou zmrzlinou – skutečná pochoutka.",
-      "description_pl": "Pyszny strudel jabłkowy w połączeniu z kremowymi lodami waniliowymi – prawdziwa uczta dla podniebienia."
+      "description_nl": "Heerlijke appelstrudel met romig vanille-ijs – een echte traktatie.",
+      "description_cs": "Lahodný jablečný štrúdl s krémovou vanilkovou zmrzlinou – skutečná pochoutka.",
+      "description_pl": "Pyszny strudel jabłkowy z kremowymi lodami waniliowymi – prawdziwa uczta dla podniebienia."
     },
     {
       "name": "Topfenstrudel",
