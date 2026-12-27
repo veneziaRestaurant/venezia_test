@@ -67,13 +67,19 @@ const dish = fields.object({
   name_en: fields.text({ label: 'الاسم (إنجليزي)', description: 'فارغ = الاسم الألماني' }),
   description_en: fields.text({ label: 'الوصف (إنجليزي)', multiline: true }),
   name_nl: fields.text({ label: 'الاسم (هولندي)', description: 'فارغ = الاسم الإنجليزي' }),
+  name_pl: fields.text({ label: 'الاسم (بولندي)', description: 'فارغ = الاسم الإنجليزي' }),
+  name_cs: fields.text({ label: 'الاسم (تشيكي)', description: 'فارغ = الاسم الإنجليزي' }),
   description_nl: fields.text({ label: 'الوصف (هولندي)', multiline: true }),
+  description_pl: fields.text({ label: 'الوصف (بولندي)', multiline: true }),
+  description_cs: fields.text({ label: 'الوصف (تشيكي)', multiline: true }),
   group: fields.text({
     label: 'عنوان فرعي (ألماني، اختياري)',
     description: 'مثال: "Limonaden". الأصناف بنفس العنوان الفرعي تُجمع معاً.',
   }),
   group_en: fields.text({ label: 'عنوان فرعي (إنجليزي)' }),
   group_nl: fields.text({ label: 'عنوان فرعي (هولندي)' }),
+  group_pl: fields.text({ label: 'عنوان فرعي (بولندي)' }),
+  group_cs: fields.text({ label: 'عنوان فرعي (تشيكي)' }),
 });
 
 const siteImage = (label: string) =>
@@ -100,6 +106,8 @@ export default config({
         name: fields.slug({ name: { label: 'اسم القسم (ألماني)' }, slug: { label: 'اسم الملف (تلقائي)' } }),
         name_en: fields.text({ label: 'اسم القسم (إنجليزي)' }),
         name_nl: fields.text({ label: 'اسم القسم (هولندي)' }),
+        name_pl: fields.text({ label: 'اسم القسم (بولندي)' }),
+        name_cs: fields.text({ label: 'اسم القسم (تشيكي)' }),
         order: fields.integer({
           label: 'الترتيب',
           description: 'رقم أصغر = أعلى في الصفحة (10، 20، 30 … يترك مجالاً للإضافة بينها)',
@@ -123,6 +131,8 @@ export default config({
         note: fields.text({ label: 'ملاحظة (ألماني، اختياري)', description: 'مثال: "Alle Pizzen enthalten A, C, F, G, P"' }),
         note_en: fields.text({ label: 'ملاحظة (إنجليزي)' }),
         note_nl: fields.text({ label: 'ملاحظة (هولندي)' }),
+        note_pl: fields.text({ label: 'ملاحظة (بولندي)' }),
+        note_cs: fields.text({ label: 'ملاحظة (تشيكي)' }),
         dishes: fields.array(dish, {
           label: 'الأصناف / المشروبات',
           itemLabel: (props) => {
@@ -145,6 +155,8 @@ export default config({
         tagline: fields.text({ label: 'الشعار (ألماني)' }),
         tagline_en: fields.text({ label: 'الشعار (إنجليزي)' }),
         tagline_nl: fields.text({ label: 'الشعار (هولندي)' }),
+        tagline_pl: fields.text({ label: 'الشعار (بولندي)' }),
+        tagline_cs: fields.text({ label: 'الشعار (تشيكي)' }),
         url: fields.url({ label: 'عنوان الموقع', description: 'مثال: https://www.venezia-pizzeria.at' }),
         street: fields.text({ label: 'الشارع ورقم المبنى' }),
         zip: fields.text({ label: 'الرمز البريدي' }),
@@ -211,6 +223,8 @@ export default config({
             reason: fields.text({ label: 'السبب (ألماني، اختياري)', description: 'مثال: Weihnachten, Betriebsurlaub' }),
             reason_en: fields.text({ label: 'السبب (إنجليزي)', description: 'مثال: Christmas, Holidays' }),
             reason_nl: fields.text({ label: 'السبب (هولندي)', description: 'مثال: Kerstmis, Vakantie' }),
+            reason_pl: fields.text({ label: 'السبب (بولندي)', description: 'مثال: Boże Narodzenie, Urlop' }),
+            reason_cs: fields.text({ label: 'السبب (تشيكي)', description: 'مثال: Vánoce, Dovolená' }),
           }),
           {
             label: '⛔ أيام إغلاق استثنائية (عطلة، إجازة …)',
@@ -223,6 +237,8 @@ export default config({
         hoursNote: fields.text({ label: 'ملاحظة عن الأوقات (ألماني، اختياري)', description: 'مثال: Küche bis 21:30' }),
         hoursNote_en: fields.text({ label: 'ملاحظة عن الأوقات (إنجليزي)' }),
         hoursNote_nl: fields.text({ label: 'ملاحظة عن الأوقات (هولندي)' }),
+        hoursNote_pl: fields.text({ label: 'ملاحظة عن الأوقات (بولندي)' }),
+        hoursNote_cs: fields.text({ label: 'ملاحظة عن الأوقات (تشيكي)' }),
         reservationTemplate: fields.text({
           label: 'نص رسالة واتساب للحجز (ألماني)',
           multiline: true,
@@ -230,6 +246,8 @@ export default config({
         }),
         reservationTemplate_en: fields.text({ label: 'نص رسالة واتساب (إنجليزي)', multiline: true }),
         reservationTemplate_nl: fields.text({ label: 'نص رسالة واتساب (هولندي)', multiline: true }),
+        reservationTemplate_pl: fields.text({ label: 'نص رسالة واتساب (بولندي)', multiline: true }),
+        reservationTemplate_cs: fields.text({ label: 'نص رسالة واتساب (تشيكي)', multiline: true }),
         orderEnabled: fields.checkbox({
           label: '🛒 تفعيل الطلب (سلة المشتريات عبر واتساب)',
           description: 'إيقاف = تختفي أزرار „+" وسلة المشتريات من الموقع (مثلاً عند الازدحام). الدفع دائماً عند الصندوق.',
@@ -242,9 +260,13 @@ export default config({
         }),
         orderTemplate_en: fields.text({ label: 'نص رسالة الطلب (إنجليزي)', multiline: true }),
         orderTemplate_nl: fields.text({ label: 'نص رسالة الطلب (هولندي)', multiline: true }),
+        orderTemplate_pl: fields.text({ label: 'نص رسالة الطلب (بولندي)', multiline: true }),
+        orderTemplate_cs: fields.text({ label: 'نص رسالة الطلب (تشيكي)', multiline: true }),
         about: fields.text({ label: 'من نحن (ألماني)', multiline: true }),
         about_en: fields.text({ label: 'من نحن (إنجليزي)', multiline: true }),
         about_nl: fields.text({ label: 'من نحن (هولندي)', multiline: true }),
+        about_pl: fields.text({ label: 'من نحن (بولندي)', multiline: true }),
+        about_cs: fields.text({ label: 'من نحن (تشيكي)', multiline: true }),
         logo: siteImage('الشعار (Logo)'),
         heroImage: siteImage('الصورة الكبيرة في الأعلى'),
         aboutImage: siteImage('صورة „من نحن"'),

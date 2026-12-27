@@ -23,7 +23,7 @@ const t = useT(lang);
 
 const name = loc(dish, 'name', lang);
 const desc = loc(dish, 'description', lang);
-// In EN/NL zusätzlich den deutschen Originalnamen zeigen, wenn er abweicht (hilft beim Bestellen)
+// In den Fremdsprachen zusätzlich den deutschen Originalnamen zeigen, wenn er abweicht (hilft beim Bestellen)
 const original = lang !== 'de' && dish.name !== name ? dish.name : '';
 const ownImg = dishImage(dish, categorySlug);
 const img = ownImg ?? fallbackImage;
@@ -32,8 +32,9 @@ const tags = dish.tags ?? [];
 const id = `${categorySlug}-${slugify(dish.name)}-${index}`;
 
 // Suchtext in allen Sprachen, damit Gäste auch auf Englisch „mushroom" finden
-const searchText = [dish.name, dish.name_en, dish.name_nl, dish.description, dish.description_en, dish.description_nl, dish.group, dish.group_en, dish.group_nl]
-  .filter(Boolean).join(' ');
+const searchText = ['', '_en', '_nl', '_pl', '_cs']
+  .flatMap((s) => [`name${s}`, `description${s}`, `group${s}`].map((k) => (dish as unknown as Record<string, unknown>)[k]))
+  .filter((v): v is string => typeof v === 'string' && !!v).join(' ');
 const prices = [
   { price: dish.price, size: dish.size },
   ...(dish.price2 ? [{ price: dish.price2, size: dish.size2 }] : []),

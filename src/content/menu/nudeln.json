@@ -2,6 +2,8 @@
   "name": "Nudeln",
   "name_en": "Pasta",
   "name_nl": "Pasta",
+  "name_pl": "Makarony",
+  "name_cs": "Těstoviny",
   "order": 40,
   "hidden": false,
   "kind": "food",
@@ -25,7 +27,11 @@
       "name_en": "Spaghetti Carbonara",
       "description_en": "With bacon and cream sauce",
       "name_nl": "Spaghetti carbonara",
-      "description_nl": "Met spek en roomsaus"
+      "name_pl": "Spaghetti Carbonara",
+      "name_cs": "Spaghetti Carbonara",
+      "description_nl": "Met spek en roomsaus",
+      "description_pl": "Z boczkiem i sosem śmietanowym",
+      "description_cs": "Se slaninou a smetanovou omáčkou"
     },
     {
       "name": "Spaghetti Venezia",
@@ -45,7 +51,11 @@
       "name_en": "Spaghetti Venezia",
       "description_en": "With shrimps, rocket, olive oil and basil pesto",
       "name_nl": "Spaghetti Venezia",
-      "description_nl": "Met garnalen, rucola, olijfolie en basilicumpesto"
+      "name_pl": "Spaghetti Venezia",
+      "name_cs": "Spaghetti Venezia",
+      "description_nl": "Met garnalen, rucola, olijfolie en basilicumpesto",
+      "description_pl": "Z krewetkami, rukolą, oliwą z oliwek i pesto bazyliowym",
+      "description_cs": "S krevetami, rukolou, olivovým olejem a bazalkovým pestem"
     },
     {
       "name": "Spaghetti mit Meeresfrüchten",
@@ -68,7 +78,11 @@
       "name_en": "Spaghetti with Seafood",
       "description_en": "With mixed seafood and tomato sauce",
       "name_nl": "Spaghetti met zeevruchten",
-      "description_nl": "Met gemengde zeevruchten en tomatensaus"
+      "name_pl": "Spaghetti z owocami morza",
+      "name_cs": "Špagety s plody moře",
+      "description_nl": "Met gemengde zeevruchten en tomatensaus",
+      "description_pl": "Z różnymi owocami morza i sosem pomidorowym",
+      "description_cs": "S různými plody moře a rajčatovou omáčkou"
     },
     {
       "name": "Spaghetti Bolognese",
@@ -88,7 +102,11 @@
       "name_en": "Spaghetti Bolognese",
       "description_en": "With minced meat and tomato sauce",
       "name_nl": "Spaghetti bolognese",
-      "description_nl": "Met gehakt en tomatensaus"
+      "name_pl": "Spaghetti bolognese",
+      "name_cs": "Špagety Bolognese",
+      "description_nl": "Met gehakt en tomatensaus",
+      "description_pl": "Z mięsem mielonym i sosem pomidorowym",
+      "description_cs": "S mletým masem a rajčatovou omáčkou"
     },
     {
       "name": "Penne al Tonno",
@@ -109,7 +127,11 @@
       "name_en": "Penne al Tonno",
       "description_en": "With tuna, rocket, olives, mild peppers and tomato sauce",
       "name_nl": "Penne al tonno",
-      "description_nl": "Met tonijn, rucola, olijven, milde pepers en tomatensaus"
+      "name_pl": "Penne al Tonno",
+      "name_cs": "Penne al Tonno",
+      "description_nl": "Met tonijn, rucola, olijven, milde pepers en tomatensaus",
+      "description_pl": "Z tuńczykiem, rukolą, oliwkami, łagodnymi papryczkami i sosem pomidorowym",
+      "description_cs": "S tuňákem, rukolou, olivami, jemnými feferonkami a rajčatovou omáčkou"
     },
     {
       "name": "Penne Milanese",
@@ -130,7 +152,11 @@
       "name_en": "Penne Milanese",
       "description_en": "With turkey, broccoli and mushrooms in cream sauce, baked with mozzarella",
       "name_nl": "Penne milanese",
-      "description_nl": "Met kalkoen, broccoli en champignons in roomsaus, gegratineerd met mozzarella"
+      "name_pl": "Penne Milanese",
+      "name_cs": "Penne Milanese",
+      "description_nl": "Met kalkoen, broccoli en champignons in roomsaus, gegratineerd met mozzarella",
+      "description_pl": "Z indykiem, brokułami i pieczarkami w sosie śmietanowym, zapiekane z mozzarellą",
+      "description_cs": "S krůtím masem, brokolicí a žampiony ve smetanové omáčce, zapečené s mozzarellou"
     },
     {
       "name": "Tortellini Carbonara",
@@ -150,7 +176,11 @@
       "name_en": "Tortellini Carbonara",
       "description_en": "With bacon and cream sauce, baked with mozzarella",
       "name_nl": "Tortellini carbonara",
-      "description_nl": "Met spek en roomsaus, gegratineerd met mozzarella"
+      "name_pl": "Tortellini Carbonara",
+      "name_cs": "Tortellini Carbonara",
+      "description_nl": "Met spek en roomsaus, gegratineerd met mozzarella",
+      "description_pl": "Z boczkiem i sosem śmietanowym, zapiekane z mozzarellą",
+      "description_cs": "Se slaninou a smetanovou omáčkou, zapečené s mozzarellou"
     },
     {
       "name": "Lasagne al Forno",
@@ -171,7 +201,11 @@
       "name_en": "Lasagne al Forno",
       "description_en": "With minced meat in tomato sauce, baked with mozzarella",
       "name_nl": "Lasagne al forno",
-      "description_nl": "Met gehakt in tomatensaus, gegratineerd met mozzarella"
+      "name_pl": "Lasagne al Forno",
+      "name_cs": "Lasagne al Forno",
+      "description_nl": "Met gehakt in tomatensaus, gegratineerd met mozzarella",
+      "description_pl": "Z mięsem mielonym w sosie pomidorowym, zapiekana z mozzarellą",
+      "description_cs": "S mletým masem v rajčatové omáčce, zapečené s mozzarellou"
     },
     {
       "name": "Hausgemachte Spinatspätzle",
@@ -190,7 +224,11 @@
       "name_en": "Homemade Spinach Spätzle",
       "description_en": "With ham cream sauce, baked with mozzarella",
       "name_nl": "Huisgemaakte spinazie-spätzle",
-      "description_nl": "Met ham-roomsaus, gegratineerd met mozzarella"
+      "name_pl": "Domowe kluseczki szpinakowe (Spätzle)",
+      "name_cs": "Domácí špenátové halušky (Spätzle)",
+      "description_nl": "Met ham-roomsaus, gegratineerd met mozzarella",
+      "description_pl": "Z sosem śmietanowym z szynką, zapiekane z mozzarellą",
+      "description_cs": "Se šunkovo-smetanovou omáčkou, zapečené s mozzarellou"
     }
   ]
 }

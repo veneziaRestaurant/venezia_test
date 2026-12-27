@@ -2,6 +2,8 @@
   "name": "Bier",
   "name_en": "Beer",
   "name_nl": "Bier",
+  "name_pl": "Piwo",
+  "name_cs": "Pivo",
   "order": 120,
   "hidden": false,
   "kind": "drinks",
@@ -22,7 +24,13 @@
       "soldOut": false,
       "hidden": false,
       "name_en": "Kaiser beer (draught)",
-      "name_nl": "Kaiser bier (van de tap)"
+      "name_nl": "Kaiser bier (van de tap)",
+      "name_pl": "Piwo Kaiser (z beczki)",
+      "name_cs": "Pivo Kaiser (točené)",
+      "description_pl": "",
+      "description_cs": "",
+      "group_pl": "",
+      "group_cs": ""
     },
     {
       "name": "Radler",
@@ -42,7 +50,13 @@
       "name_en": "Radler (beer with lemonade)",
       "description_en": "Beer with lemonade",
       "name_nl": "Radler (bier met limonade)",
-      "description_nl": "Bier met limonade"
+      "name_pl": "Radler (piwo z lemoniadą)",
+      "name_cs": "Radler (pivo s limonádou)",
+      "description_nl": "Bier met limonade",
+      "description_pl": "Piwo z lemoniadą",
+      "description_cs": "Pivo s limonádou",
+      "group_pl": "",
+      "group_cs": ""
     },
     {
       "name": "Alkoholfreies Bier",
@@ -58,7 +72,13 @@
       "soldOut": false,
       "hidden": false,
       "name_en": "Alcohol-free beer",
-      "name_nl": "Alcoholvrij bier"
+      "name_nl": "Alcoholvrij bier",
+      "name_pl": "Piwo bezalkoholowe",
+      "name_cs": "Nealkoholické pivo",
+      "description_pl": "",
+      "description_cs": "",
+      "group_pl": "",
+      "group_cs": ""
     },
     {
       "name": "Weißbier",
@@ -73,7 +93,13 @@
       "soldOut": false,
       "hidden": false,
       "name_en": "Wheat beer",
-      "name_nl": "Witbier"
+      "name_nl": "Witbier",
+      "name_pl": "Piwo pszeniczne",
+      "name_cs": "Pšeničné pivo",
+      "description_pl": "",
+      "description_cs": "",
+      "group_pl": "",
+      "group_cs": ""
     },
     {
       "name": "Alkoholfreies Weißbier",
@@ -88,7 +114,13 @@
       "soldOut": false,
       "hidden": false,
       "name_en": "Alcohol-free wheat beer",
-      "name_nl": "Alcoholvrij witbier"
+      "name_nl": "Alcoholvrij witbier",
+      "name_pl": "Bezalkoholowe piwo pszeniczne",
+      "name_cs": "Nealkoholické pšeničné pivo",
+      "description_pl": "",
+      "description_cs": "",
+      "group_pl": "",
+      "group_cs": ""
     },
     {
       "name": "Dunkles Weizen",
@@ -103,7 +135,15 @@
       "soldOut": false,
       "hidden": false,
       "name_en": "Dark wheat beer",
-      "name_nl": "Donker weizenbier"
+      "name_nl": "Donker weizenbier",
+      "name_pl": "Ciemne piwo pszeniczne",
+      "name_cs": "Tmavé pšeničné pivo",
+      "description_pl": "",
+      "description_cs": "",
+      "group_pl": "",
+      "group_cs": ""
     }
-  ]
+  ],
+  "note_pl": "",
+  "note_cs": ""
 }

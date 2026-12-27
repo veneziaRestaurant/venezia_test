@@ -35,11 +35,13 @@ const DAYS = ['su', 'mo', 'tu', 'we', 'th', 'fr', 'sa'];
  * „Fire-and-forget“: kostet keine Wartezeit, überlebt den Wechsel zu WhatsApp,
  * zeigt dem Gast nichts an und blockiert nie. Deaktiviert, wenn keine URL gesetzt ist.
  */
-function logStat(type: string, data: { date: string; time: string; items: string; total: string }, hp: string) {
+type StatData = { date: string; time: string; items: string; total: string; iso: string; persons: string; mode: string };
+function logStat(type: string, data: StatData, hp: string) {
   const url = cfg.stats;
   if (!url || hp) return; // keine URL = aus; gefüllter Honeypot = Bot, ignorieren
   try {
-    const body = JSON.stringify({ type, date: data.date, time: data.time, items: data.items, total: data.total, hp: '' });
+    // iso = gewähltes Datum (YYYY-MM-DD) für das Dashboard; lang = Sprache der Seite. Alles anonym.
+    const body = JSON.stringify({ type, ...data, lang: cfg.locale, hp: '' });
     const blob = new Blob([body], { type: 'text/plain;charset=UTF-8' }); // text/plain vermeidet CORS-Preflight
     if (!(navigator.sendBeacon && navigator.sendBeacon(url, blob))) {
       fetch(url, { method: 'POST', body, keepalive: true, mode: 'no-cors' }).catch(() => {});
@@ -238,8 +240,11 @@ const closedMessage = (special?: { reason: string }, tooLate = false) =>
       .replaceAll('{date}', dateText)
       .replaceAll('{time}', String(data.get('time')))
       .replaceAll('{note}', note ? `📝 ${cfg.noteLabel}: ${note}\n` : '');
-    // Anonyme Statistik (ohne Name/Notiz/Personen) – stört den Ablauf nie
-    logStat('Reservierung', { date: dateText, time: String(data.get('time')), items: '', total: '' }, String(data.get('website') || ''));
+    // Anonyme Statistik (ohne Name/Notiz) – stört den Ablauf nie
+    logStat('Reservierung', {
+      date: dateText, time: String(data.get('time')), items: '', total: '',
+      iso: String(data.get('date') || ''), persons: String(data.get('persons') || ''), mode: 'table',
+    }, String(data.get('website') || ''));
     const url = `https://wa.me/${cfg.whatsapp}?text=${encodeURIComponent(text)}`;
     const win = window.open(url, '_blank', 'noopener');
     if (!win) location.href = url;
@@ -448,7 +453,10 @@ const closedMessage = (special?: { reason: string }, tooLate = false) =>
       .replaceAll('{note}', note ? `📝 ${cfg.noteLabel}: ${note}\n` : '');
     // Anonyme Statistik (ohne Name/Notiz) – einzeilige Positionsliste
     const itemsFlat = lines.map((l) => `${l.qty}× ${l.nameDe}${l.size ? ` (${l.size})` : ''}`).join(', ');
-    logStat('Bestellung', { date: dateText, time: time.value, items: itemsFlat, total: money.format(total()) }, String(data.get('website') || ''));
+    logStat('Bestellung', {
+      date: dateText, time: time.value, items: itemsFlat, total: money.format(total()),
+      iso: date.value, persons: mode() === 'dinein' ? String(data.get('persons') || '') : '', mode: mode(),
+    }, String(data.get('website') || ''));
     const url = `https://wa.me/${cfg.whatsapp}?text=${encodeURIComponent(text)}`;
     const win = window.open(url, '_blank', 'noopener');
     if (!win) location.href = url;

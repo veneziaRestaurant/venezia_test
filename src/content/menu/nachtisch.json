@@ -2,6 +2,8 @@
   "name": "Nachtisch",
   "name_en": "Dessert",
   "name_nl": "Nagerecht",
+  "name_pl": "Desery",
+  "name_cs": "Dezerty",
   "order": 95,
   "hidden": false,
   "kind": "food",
@@ -27,7 +29,11 @@
       "name_en": "Banana Split",
       "description_en": "Delicious vanilla ice cream and banana halves, garnished with almond flakes, chocolate sauce and whipped cream.",
       "name_nl": "Bananensplit",
-      "description_nl": "Heerlijk vanille-ijs en bananenhelften, gegarneerd met amandelschaafsel, chocoladesaus en slagroom."
+      "name_pl": "Banana split",
+      "name_cs": "Banana split",
+      "description_nl": "Heerlijk vanille-ijs en bananenhelften, gegarneerd met amandelschaafsel, chocoladesaus en slagroom.",
+      "description_pl": "Pyszne lody waniliowe z połówkami banana, płatkami migdałów, sosem czekoladowym i bitą śmietaną.",
+      "description_cs": "Lahodná vanilková zmrzlina s půlkami banánu, mandlovými lupínky, čokoládovou polevou a šlehačkou."
     },
     {
       "name": "Mini Viennetta",
@@ -49,7 +55,11 @@
       "name_en": "Mini Viennetta",
       "description_en": "Creamy vanilla ice cream swirled with delicate, crispy flakes.",
       "name_nl": "Mini Viennetta",
-      "description_nl": "Romig vanille-ijs, verrijkt met flinterdunne, knapperige krokantjes."
+      "name_pl": "Mini Viennetta",
+      "name_cs": "Mini Viennetta",
+      "description_nl": "Romig vanille-ijs, verrijkt met flinterdunne, knapperige krokantjes.",
+      "description_pl": "Kremowe lody waniliowe przekładane cieniutkimi, chrupiącymi listkami.",
+      "description_cs": "Krémová vanilková zmrzlina protkaná jemnými křupavými plátky."
     },
     {
       "name": "Heisse Liebe",
@@ -71,7 +81,11 @@
       "name_en": "Heisse Liebe",
       "description_en": "Delicious vanilla ice cream topped with warm, marinated raspberries and finished with whipped cream.",
       "name_nl": "Heisse Liebe",
-      "description_nl": "Heerlijk vanille-ijs overgoten met warme, gemarineerde frambozen en afgewerkt met slagroom."
+      "name_pl": "",
+      "name_cs": "",
+      "description_nl": "Heerlijk vanille-ijs overgoten met warme, gemarineerde frambozen en afgewerkt met slagroom.",
+      "description_pl": "",
+      "description_cs": ""
     },
     {
       "name": "Kaiserschmarrn",
@@ -93,7 +107,11 @@
       "name_en": "Kaiserschmarrn",
       "description_en": "Golden-baked pastry, delicately enhanced with raisins – an imperial delight.",
       "name_nl": "Kaiserschmarrn",
-      "description_nl": "Goudbruin gebakken deeg, verfijnd met rozijnen – een keizerlijk genot."
+      "name_pl": "Kaiserschmarrn (cesarski omlet)",
+      "name_cs": "Kaiserschmarrn (císařský trhanec)",
+      "description_nl": "Goudbruin gebakken deeg, verfijnd met rozijnen – een keizerlijk genot.",
+      "description_pl": "Złocisto usmażone ciasto z rodzynkami – cesarska rozkosz.",
+      "description_cs": "Dozlatova upečené těsto s rozinkami – císařský požitek."
     },
     {
       "name": "Eiskaffee",
@@ -115,7 +133,11 @@
       "name_en": "Iced Coffee",
       "description_en": "Delicious vanilla ice cream and chilled coffee, topped with whipped cream.",
       "name_nl": "IJskoffie",
-      "description_nl": "Heerlijk vanille-ijs en ijskoude koffie, gegarneerd met slagroom."
+      "name_pl": "Kawa mrożona",
+      "name_cs": "Ledová káva",
+      "description_nl": "Heerlijk vanille-ijs en ijskoude koffie, gegarneerd met slagroom.",
+      "description_pl": "Pyszne lody waniliowe i schłodzona kawa, z bitą śmietaną.",
+      "description_cs": "Lahodná vanilková zmrzlina s vychlazenou kávou, dozdobená šlehačkou."
     },
     {
       "name": "Kinderbecher",
@@ -137,7 +159,11 @@
       "name_en": "Kids' Sundae",
       "description_en": "For our little guests: Two delicious flavors of ice cream, colorfully and playfully decorated.",
       "name_nl": "Kinderijsje",
-      "description_nl": "Voor onze kleine gasten: Twee heerlijke smaken ijs, kleurrijk en vrolijk versierd."
+      "name_pl": "Pucharek lodowy dla dzieci",
+      "name_cs": "Dětský zmrzlinový pohár",
+      "description_nl": "Voor onze kleine gasten: Twee heerlijke smaken ijs, kleurrijk en vrolijk versierd.",
+      "description_pl": "Dla naszych małych gości: dwa smaki pysznych lodów, kolorowo i wesoło udekorowane.",
+      "description_cs": "Pro naše malé hosty: dva druhy lahodné zmrzliny, barevně a vesele ozdobené."
     },
     {
       "name": "Coupe Dänemark",
@@ -159,7 +185,11 @@
       "name_en": "Coupe Dänemark",
       "description_en": "Delicious vanilla ice cream with warm chocolate sauce and whipped cream.",
       "name_nl": "Coupe Dänemark",
-      "description_nl": "Heerlijk vanille-ijs met warme chocoladesaus en slagroom."
+      "name_pl": "Coupe Dänemark (puchar duński)",
+      "name_cs": "Coupe Dänemark (dánský pohár)",
+      "description_nl": "Heerlijk vanille-ijs met warme chocoladesaus en slagroom.",
+      "description_pl": "Pyszne lody waniliowe z ciepłym sosem czekoladowym i bitą śmietaną.",
+      "description_cs": "Lahodná vanilková zmrzlina s teplou čokoládovou polevou a šlehačkou."
     },
     {
       "name": "Apfelstrudel mit Vanilleeis",
@@ -181,7 +211,11 @@
       "name_en": "Apple Strudel with Vanilla Ice Cream",
       "description_en": "Delicious apple strudel combined with creamy vanilla ice cream – a true treat.",
       "name_nl": "Appelstrudel met vanille-ijs",
-      "description_nl": "Heerlijke appelstrudel gecombineerd met romig vanille-ijs – een waar genot."
+      "name_pl": "Strudel jabłkowy z lodami waniliowymi",
+      "name_cs": "Jablečný štrúdl s vanilkovou zmrzlinou",
+      "description_nl": "Heerlijke appelstrudel gecombineerd met romig vanille-ijs – een waar genot.",
+      "description_cs": "",
+      "description_pl": ""
     },
     {
       "name": "Topfenstrudel",
@@ -203,7 +237,11 @@
       "name_en": "Topfenstrudel",
       "description_en": "Traditional Austrian sweet quark filling wrapped in crispy pastry.",
       "name_nl": "Topfenstrudel",
-      "description_nl": "Typisch Oostenrijkse zoete kwarkvulling in knapperig deeg."
+      "name_pl": "Strudel z twarogiem (Topfenstrudel)",
+      "name_cs": "Tvarohový štrúdl (Topfenstrudel)",
+      "description_nl": "Typisch Oostenrijkse zoete kwarkvulling in knapperig deeg.",
+      "description_pl": "Typowo austriackie nadzienie z twarogu w chrupiącym cieście.",
+      "description_cs": "Typicky rakouská tvarohová náplň v křupavém těstě."
     }
   ]
 }

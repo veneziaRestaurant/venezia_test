@@ -12,7 +12,7 @@ const t = useT(lang);
     <a href={withBase(LANG_META[lang].path)} class="font-display text-2xl font-semibold tracking-wide no-underline" style="text-decoration:none">
       {site.name}
     </a>
-    <nav aria-label="Hauptnavigation" class="hidden lg:flex gap-6">
+    <nav aria-label={t('nav.main')} class="hidden lg:flex gap-6">
       <a href="#speisekarte">{t('nav.menu')}</a>
       <a href="#galerie">{t('nav.gallery')}</a>
       <a href="#ueber-uns">{t('nav.about')}</a>

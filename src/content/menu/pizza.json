@@ -2,6 +2,8 @@
   "name": "Pizza",
   "name_en": "Pizza",
   "name_nl": "Pizza",
+  "name_pl": "Pizza",
+  "name_cs": "Pizza",
   "order": 10,
   "hidden": false,
   "kind": "food",
@@ -9,6 +11,8 @@
   "note": "Hausgemachte Steinofenpizza · Alle Pizzen enthalten A, C, F, G, P",
   "note_en": "Homemade stone-oven pizza · All pizzas contain A, C, F, G, P",
   "note_nl": "Huisgemaakte steenovenpizza · Alle pizza’s bevatten A, C, F, G, P",
+  "note_pl": "Domowa pizza z pieca kamiennego · Wszystkie pizze zawierają A, C, F, G, P",
+  "note_cs": "Domácí pizza z kamenné pece · Všechny pizzy obsahují A, C, F, G, P",
   "dishes": [
     {
       "name": "Margherita",
@@ -32,7 +36,11 @@
       "name_en": "Margherita",
       "description_en": "Tomato sauce and mozzarella",
       "name_nl": "Margherita",
-      "description_nl": "Tomatensaus en mozzarella"
+      "name_pl": "Margherita",
+      "name_cs": "Margherita",
+      "description_nl": "Tomatensaus en mozzarella",
+      "description_pl": "Sos pomidorowy i mozzarella",
+      "description_cs": "Rajčatová omáčka a mozzarella"
     },
     {
       "name": "Salami",
@@ -53,7 +61,11 @@
       "name_en": "Salami",
       "description_en": "Tomato sauce, mozzarella and salami",
       "name_nl": "Salami",
-      "description_nl": "Tomatensaus, mozzarella en salami"
+      "name_pl": "Salami",
+      "name_cs": "Salami",
+      "description_nl": "Tomatensaus, mozzarella en salami",
+      "description_pl": "Sos pomidorowy, mozzarella i salami",
+      "description_cs": "Rajčatová omáčka, mozzarella a salám"
     },
     {
       "name": "Cardinale",
@@ -74,7 +86,11 @@
       "name_en": "Cardinale",
       "description_en": "Tomato sauce, mozzarella and ham",
       "name_nl": "Cardinale",
-      "description_nl": "Tomatensaus, mozzarella en ham"
+      "name_pl": "Cardinale",
+      "name_cs": "Cardinale",
+      "description_nl": "Tomatensaus, mozzarella en ham",
+      "description_pl": "Sos pomidorowy, mozzarella i szynka",
+      "description_cs": "Rajčatová omáčka, mozzarella a šunka"
     },
     {
       "name": "Spinaci",
@@ -97,7 +113,11 @@
       "name_en": "Spinaci",
       "description_en": "Tomato sauce, mozzarella, leaf spinach, feta cheese, onions and garlic",
       "name_nl": "Spinaci",
-      "description_nl": "Tomatensaus, mozzarella, bladspinazie, fetakaas, uien en knoflook"
+      "name_pl": "Spinaci",
+      "name_cs": "Spinaci",
+      "description_nl": "Tomatensaus, mozzarella, bladspinazie, fetakaas, uien en knoflook",
+      "description_pl": "Sos pomidorowy, mozzarella, szpinak liściasty, ser feta, cebula i czosnek",
+      "description_cs": "Rajčatová omáčka, mozzarella, listový špenát, sýr feta, cibule a česnek"
     },
     {
       "name": "Vegetaria",
@@ -120,7 +140,11 @@
       "name_en": "Vegetaria",
       "description_en": "Tomato sauce, mozzarella, onions, sweetcorn, mushrooms, peppers and hot peppers",
       "name_nl": "Vegetaria",
-      "description_nl": "Tomatensaus, mozzarella, uien, maïs, champignons, paprika en hete pepers"
+      "name_pl": "Vegetaria",
+      "name_cs": "Vegetaria",
+      "description_nl": "Tomatensaus, mozzarella, uien, maïs, champignons, paprika en hete pepers",
+      "description_pl": "Sos pomidorowy, mozzarella, cebula, kukurydza, pieczarki, papryka i ostre papryczki",
+      "description_cs": "Rajčatová omáčka, mozzarella, cibule, kukuřice, žampiony, paprika a feferonky"
     },
     {
       "name": "Toskana",
@@ -141,7 +165,11 @@
       "name_en": "Toscana",
       "description_en": "Tomato sauce, mozzarella, ham, bacon and mushrooms",
       "name_nl": "Toscana",
-      "description_nl": "Tomatensaus, mozzarella, ham, spek en champignons"
+      "name_pl": "Toscana",
+      "name_cs": "Toscana",
+      "description_nl": "Tomatensaus, mozzarella, ham, spek en champignons",
+      "description_pl": "Sos pomidorowy, mozzarella, szynka, boczek i pieczarki",
+      "description_cs": "Rajčatová omáčka, mozzarella, šunka, slanina a žampiony"
     },
     {
       "name": "Hawaii",
@@ -162,7 +190,11 @@
       "name_en": "Hawaii",
       "description_en": "Tomato sauce, mozzarella, ham and pineapple",
       "name_nl": "Hawaii",
-      "description_nl": "Tomatensaus, mozzarella, ham en ananas"
+      "name_pl": "Hawaii",
+      "name_cs": "Hawaii",
+      "description_nl": "Tomatensaus, mozzarella, ham en ananas",
+      "description_pl": "Sos pomidorowy, mozzarella, szynka i ananas",
+      "description_cs": "Rajčatová omáčka, mozzarella, šunka a ananas"
     },
     {
       "name": "Tonno",
@@ -183,7 +215,11 @@
       "name_en": "Tonno",
       "description_en": "Tomato sauce, mozzarella, tuna and onions",
       "name_nl": "Tonno",
-      "description_nl": "Tomatensaus, mozzarella, tonijn en uien"
+      "name_pl": "Tonno",
+      "name_cs": "Tonno",
+      "description_nl": "Tomatensaus, mozzarella, tonijn en uien",
+      "description_pl": "Sos pomidorowy, mozzarella, tuńczyk i cebula",
+      "description_cs": "Rajčatová omáčka, mozzarella, tuňák a cibule"
     },
     {
       "name": "Calzone",
@@ -204,7 +240,11 @@
       "name_en": "Calzone",
       "description_en": "Folded, filled with tomato sauce, mozzarella, ham, salami and mushrooms",
       "name_nl": "Calzone",
-      "description_nl": "Dichtgevouwen, gevuld met tomatensaus, mozzarella, ham, salami en champignons"
+      "name_pl": "Calzone",
+      "name_cs": "Calzone",
+      "description_nl": "Dichtgevouwen, gevuld met tomatensaus, mozzarella, ham, salami en champignons",
+      "description_pl": "Składana, nadziewana sosem pomidorowym, mozzarellą, szynką, salami i pieczarkami",
+      "description_cs": "Přeložená, plněná rajčatovou omáčkou, mozzarellou, šunkou, salámem a žampiony"
     },
     {
       "name": "Mexicana",
@@ -228,7 +268,11 @@
       "name_en": "Mexicana",
       "description_en": "Tomato sauce, mozzarella, onions, sweetcorn and jalapeños",
       "name_nl": "Mexicana",
-      "description_nl": "Tomatensaus, mozzarella, uien, maïs en jalapeños"
+      "name_pl": "Mexicana",
+      "name_cs": "Mexicana",
+      "description_nl": "Tomatensaus, mozzarella, uien, maïs en jalapeños",
+      "description_pl": "Sos pomidorowy, mozzarella, cebula, kukurydza i jalapeño",
+      "description_cs": "Rajčatová omáčka, mozzarella, cibule, kukuřice a jalapeños"
     },
     {
       "name": "Capricciosa",
@@ -249,7 +293,11 @@
       "name_en": "Capricciosa",
       "description_en": "Tomato sauce, mozzarella, ham, mushrooms and artichokes",
       "name_nl": "Capricciosa",
-      "description_nl": "Tomatensaus, mozzarella, ham, champignons en artisjokken"
+      "name_pl": "Capricciosa",
+      "name_cs": "Capricciosa",
+      "description_nl": "Tomatensaus, mozzarella, ham, champignons en artisjokken",
+      "description_pl": "Sos pomidorowy, mozzarella, szynka, pieczarki i karczochy",
+      "description_cs": "Rajčatová omáčka, mozzarella, šunka, žampiony a artyčoky"
     },
     {
       "name": "Quattro Stagioni",
@@ -270,7 +318,11 @@
       "name_en": "Quattro Stagioni",
       "description_en": "Tomato sauce, mozzarella, ham, salami, mushrooms and artichokes",
       "name_nl": "Quattro Stagioni",
-      "description_nl": "Tomatensaus, mozzarella, ham, salami, champignons en artisjokken"
+      "name_pl": "Quattro Stagioni",
+      "name_cs": "Quattro Stagioni",
+      "description_nl": "Tomatensaus, mozzarella, ham, salami, champignons en artisjokken",
+      "description_pl": "Sos pomidorowy, mozzarella, szynka, salami, pieczarki i karczochy",
+      "description_cs": "Rajčatová omáčka, mozzarella, šunka, salám, žampiony a artyčoky"
     },
     {
       "name": "Torino",
@@ -291,7 +343,11 @@
       "name_en": "Torino",
       "description_en": "Tomato sauce, mozzarella, ham, salami, bacon and onions",
       "name_nl": "Torino",
-      "description_nl": "Tomatensaus, mozzarella, ham, salami, spek en uien"
+      "name_pl": "Torino",
+      "name_cs": "Torino",
+      "description_nl": "Tomatensaus, mozzarella, ham, salami, spek en uien",
+      "description_pl": "Sos pomidorowy, mozzarella, szynka, salami, boczek i cebula",
+      "description_cs": "Rajčatová omáčka, mozzarella, šunka, salám, slanina a cibule"
     },
     {
       "name": "Venezia",
@@ -314,7 +370,11 @@
       "name_en": "Venezia",
       "description_en": "Tomato sauce, mozzarella, ham, salami, mushrooms, sweetcorn, jalapeños and garlic",
       "name_nl": "Venezia",
-      "description_nl": "Tomatensaus, mozzarella, ham, salami, champignons, maïs, jalapeños en knoflook"
+      "name_pl": "Venezia",
+      "name_cs": "Venezia",
+      "description_nl": "Tomatensaus, mozzarella, ham, salami, champignons, maïs, jalapeños en knoflook",
+      "description_pl": "Sos pomidorowy, mozzarella, szynka, salami, pieczarki, kukurydza, jalapeño i czosnek",
+      "description_cs": "Rajčatová omáčka, mozzarella, šunka, salám, žampiony, kukuřice, jalapeños a česnek"
     },
     {
       "name": "Frieden",
@@ -335,7 +395,11 @@
       "name_en": "Frieden",
       "description_en": "Tomato sauce, mozzarella, gyros, bacon, mushrooms, peppers and gorgonzola",
       "name_nl": "Frieden",
-      "description_nl": "Tomatensaus, mozzarella, gyros, spek, champignons, paprika en gorgonzola"
+      "name_pl": "Frieden",
+      "name_cs": "Frieden",
+      "description_nl": "Tomatensaus, mozzarella, gyros, spek, champignons, paprika en gorgonzola",
+      "description_pl": "Sos pomidorowy, mozzarella, gyros, boczek, pieczarki, papryka i gorgonzola",
+      "description_cs": "Rajčatová omáčka, mozzarella, gyros, slanina, žampiony, paprika a gorgonzola"
     },
     {
       "name": "Frutti di Mare",
@@ -356,7 +420,11 @@
       "name_en": "Frutti di Mare",
       "description_en": "Tomato sauce, mozzarella, seafood, anchovies and garlic",
       "name_nl": "Frutti di Mare",
-      "description_nl": "Tomatensaus, mozzarella, zeevruchten, ansjovis en knoflook"
+      "name_pl": "Frutti di Mare",
+      "name_cs": "Frutti di Mare",
+      "description_nl": "Tomatensaus, mozzarella, zeevruchten, ansjovis en knoflook",
+      "description_pl": "Sos pomidorowy, mozzarella, owoce morza, sardele i czosnek",
+      "description_cs": "Rajčatová omáčka, mozzarella, plody moře, ančovičky a česnek"
     },
     {
       "name": "Napolitana",
@@ -377,7 +445,11 @@
       "name_en": "Napolitana",
       "description_en": "Tomato sauce, mozzarella, salami, anchovies, egg and garlic",
       "name_nl": "Napolitana",
-      "description_nl": "Tomatensaus, mozzarella, salami, ansjovis, ei en knoflook"
+      "name_pl": "Napolitana",
+      "name_cs": "Napolitana",
+      "description_nl": "Tomatensaus, mozzarella, salami, ansjovis, ei en knoflook",
+      "description_pl": "Sos pomidorowy, mozzarella, salami, sardele, jajko i czosnek",
+      "description_cs": "Rajčatová omáčka, mozzarella, salám, ančovičky, vejce a česnek"
     },
     {
       "name": "Prosciutto",
@@ -398,7 +470,11 @@
       "name_en": "Prosciutto",
       "description_en": "Tomato sauce, mozzarella, prosciutto, rocket, olives and parmesan",
       "name_nl": "Prosciutto",
-      "description_nl": "Tomatensaus, mozzarella, prosciutto, rucola, olijven en parmezaan"
+      "name_pl": "Prosciutto",
+      "name_cs": "Prosciutto",
+      "description_nl": "Tomatensaus, mozzarella, prosciutto, rucola, olijven en parmezaan",
+      "description_pl": "Sos pomidorowy, mozzarella, prosciutto, rukola, oliwki i parmezan",
+      "description_cs": "Rajčatová omáčka, mozzarella, prosciutto, rukola, olivy a parmazán"
     },
     {
       "name": "Funghi",
@@ -421,7 +497,11 @@
       "name_en": "Funghi",
       "description_en": "Tomato sauce, mozzarella and fresh mushrooms",
       "name_nl": "Funghi",
-      "description_nl": "Tomatensaus, mozzarella en verse champignons"
+      "name_pl": "Funghi",
+      "name_cs": "Funghi",
+      "description_nl": "Tomatensaus, mozzarella en verse champignons",
+      "description_pl": "Sos pomidorowy, mozzarella i świeże pieczarki",
+      "description_cs": "Rajčatová omáčka, mozzarella a čerstvé žampiony"
     },
     {
       "name": "Mozzarella Basilico",
@@ -444,7 +524,11 @@
       "name_en": "Mozzarella Basilico",
       "description_en": "Tomato sauce, mozzarella, fresh tomatoes and basil",
       "name_nl": "Mozzarella basilico",
-      "description_nl": "Tomatensaus, mozzarella, verse tomaten en basilicum"
+      "name_pl": "Mozzarella Basilico",
+      "name_cs": "Mozzarella Basilico",
+      "description_nl": "Tomatensaus, mozzarella, verse tomaten en basilicum",
+      "description_pl": "Sos pomidorowy, mozzarella, świeże pomidory i bazylia",
+      "description_cs": "Rajčatová omáčka, mozzarella, čerstvá rajčata a bazalka"
     }
   ]
 }

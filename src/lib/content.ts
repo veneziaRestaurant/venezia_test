@@ -1,6 +1,6 @@
 import type { ImageMetadata } from 'astro';
 import site from '../content/site.json';
-import type { Lang } from '../i18n/ui';
+import { LANG_META, type Lang } from '../i18n/ui';
 import type { AllergenCode } from './allergens';
 
 /* ---------------------------------------------------------------- Typen */
@@ -12,9 +12,15 @@ export interface Dish {
   description_en?: string;
   name_nl?: string;
   description_nl?: string;
+  name_pl?: string;
+  description_pl?: string;
+  name_cs?: string;
+  description_cs?: string;
   group?: string;
   group_en?: string;
   group_nl?: string;
+  group_pl?: string;
+  group_cs?: string;
   price: string;
   size?: string;
   price2?: string;
@@ -36,6 +42,8 @@ export interface Category {
   name: string;
   name_en?: string;
   name_nl?: string;
+  name_pl?: string;
+  name_cs?: string;
   order?: number;
   hidden?: boolean;
   kind?: 'food' | 'drinks';
@@ -43,6 +51,8 @@ export interface Category {
   note?: string;
   note_en?: string;
   note_nl?: string;
+  note_pl?: string;
+  note_cs?: string;
   dishes: Dish[];
 }
 
@@ -93,10 +103,10 @@ export function getMenu(): Category[] {
 
 /* ------------------------------------------------------------- Helfer */
 
-/** Liefert das Feld in der gewünschten Sprache; Fallback Niederländisch → Englisch → Deutsch. */
+/** Liefert das Feld in der gewünschten Sprache; Fallback (NL/PL/CS) → Englisch → Deutsch. */
 export function loc<T extends object>(obj: T, field: string, lang: Lang): string {
   const o = obj as Record<string, unknown>;
-  const chain = lang === 'de' ? [field] : lang === 'en' ? [`${field}_en`, field] : [`${field}_nl`, `${field}_en`, field];
+  const chain = lang === 'de' ? [field] : lang === 'en' ? [`${field}_en`, field] : [`${field}_${lang}`, `${field}_en`, field];
   for (const k of chain) {
     const v = o[k];
     if (typeof v === 'string' && v.trim()) return v.trim();
@@ -124,7 +134,7 @@ export function parsePrice(p?: string): number | undefined {
 export function formatPrice(p: string | undefined, lang: Lang): string {
   const n = parsePrice(p);
   if (n === undefined) return p ?? '';
-  return new Intl.NumberFormat(lang === 'nl' ? 'nl-NL' : lang === 'en' ? 'en-GB' : 'de-AT', {
+  return new Intl.NumberFormat(LANG_META[lang].locale, {
     minimumFractionDigits: 2,
     maximumFractionDigits: 2,
   }).format(n);
@@ -152,7 +162,7 @@ export const SCHEMA_DAYS: Record<string, string> = {
 };
 
 /** Ausnahmsweise geschlossene Tage (Feiertage, Urlaub) – gepflegt in der Admin-Oberfläche */
-export interface ClosedDay { from: string; to?: string | null; reason?: string; reason_en?: string; reason_nl?: string }
+export interface ClosedDay { from: string; to?: string | null; reason?: string; reason_en?: string; reason_nl?: string; reason_pl?: string; reason_cs?: string }
 
 export function closedDays(lang: Lang) {
   return ((site as { closedDays?: ClosedDay[] }).closedDays ?? [])

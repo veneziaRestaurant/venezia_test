@@ -2,6 +2,8 @@
   "name": "Wein & Sekt",
   "name_en": "Wine & sparkling",
   "name_nl": "Wijn & mousserend",
+  "name_pl": "Wino i wino musujące",
+  "name_cs": "Víno a sekt",
   "order": 130,
   "hidden": false,
   "kind": "drinks",
@@ -21,9 +23,13 @@
       "hidden": false,
       "name_en": "White wine with soda",
       "name_nl": "Witte wijn met spuitwater",
+      "name_pl": "Białe wino z wodą sodową",
+      "name_cs": "Bílý střik",
       "group": "Wein gespritzt",
       "group_en": "Wine spritzers",
-      "group_nl": "Wijnspritzers"
+      "group_nl": "Wijnspritzers",
+      "group_pl": "Szprycery",
+      "group_cs": "Vinné střiky"
     },
     {
       "name": "Roter Spritzer",
@@ -39,9 +45,13 @@
       "hidden": false,
       "name_en": "Red wine with soda",
       "name_nl": "Rode wijn met spuitwater",
+      "name_pl": "Czerwone wino z wodą sodową",
+      "name_cs": "Červený střik",
       "group": "Wein gespritzt",
       "group_en": "Wine spritzers",
-      "group_nl": "Wijnspritzers"
+      "group_nl": "Wijnspritzers",
+      "group_pl": "Szprycery",
+      "group_cs": "Vinné střiky"
     },
     {
       "name": "Süßer Spritzer",
@@ -57,9 +67,13 @@
       "hidden": false,
       "name_en": "Wine with lemonade",
       "name_nl": "Wijn met limonade",
+      "name_pl": "Wino z lemoniadą",
+      "name_cs": "Sladký střik (víno s limonádou)",
       "group": "Wein gespritzt",
       "group_en": "Wine spritzers",
-      "group_nl": "Wijnspritzers"
+      "group_nl": "Wijnspritzers",
+      "group_pl": "Szprycery",
+      "group_cs": "Vinné střiky"
     },
     {
       "name": "Sommerspritzer",
@@ -75,9 +89,13 @@
       "hidden": false,
       "name_en": "Summer spritzer (wine with more soda)",
       "name_nl": "Zomerspritzer (wijn met extra spuitwater)",
+      "name_pl": "Letni szprycer (wino z większą ilością wody sodowej)",
+      "name_cs": "Letní střik (víno s více sodou)",
       "group": "Wein gespritzt",
       "group_en": "Wine spritzers",
-      "group_nl": "Wijnspritzers"
+      "group_nl": "Wijnspritzers",
+      "group_pl": "Szprycery",
+      "group_cs": "Vinné střiky"
     },
     {
       "name": "Aperol Spritzer",
@@ -92,9 +110,13 @@
       "hidden": false,
       "name_en": "Aperol spritz",
       "name_nl": "Aperol spritz",
+      "name_pl": "Aperol Spritz",
+      "name_cs": "Aperol Spritz",
       "group": "Wein gespritzt",
       "group_en": "Wine spritzers",
-      "group_nl": "Wijnspritzers"
+      "group_nl": "Wijnspritzers",
+      "group_pl": "Szprycery",
+      "group_cs": "Vinné střiky"
     },
     {
       "name": "Hugo",
@@ -109,9 +131,13 @@
       "hidden": false,
       "name_en": "Hugo",
       "name_nl": "Hugo",
+      "name_pl": "Hugo",
+      "name_cs": "Hugo",
       "group": "Wein gespritzt",
       "group_en": "Wine spritzers",
-      "group_nl": "Wijnspritzers"
+      "group_nl": "Wijnspritzers",
+      "group_pl": "Szprycery",
+      "group_cs": "Vinné střiky"
     },
     {
       "name": "Hauswein rot (Zweigelt)",
@@ -129,9 +155,13 @@
       "hidden": false,
       "name_en": "House red wine (Zweigelt)",
       "name_nl": "Huiswijn rood (Zweigelt)",
+      "name_pl": "Wino domowe czerwone (Zweigelt)",
+      "name_cs": "Domácí víno červené (Zweigelt)",
       "group": "Offene Rotweine",
       "group_en": "Red wine by the glass",
-      "group_nl": "Rode wijn per glas"
+      "group_nl": "Rode wijn per glas",
+      "group_pl": "Wina czerwone na kieliszki",
+      "group_cs": "Červená vína rozlévaná"
     },
     {
       "name": "Hauswein rosé",
@@ -149,9 +179,13 @@
       "hidden": false,
       "name_en": "House rosé wine",
       "name_nl": "Huiswijn rosé",
+      "name_pl": "Wino domowe różowe",
+      "name_cs": "Domácí víno růžové",
       "group": "Offene Rotweine",
       "group_en": "Red wine by the glass",
-      "group_nl": "Rode wijn per glas"
+      "group_nl": "Rode wijn per glas",
+      "group_pl": "Wina czerwone na kieliszki",
+      "group_cs": "Červená vína rozlévaná"
     },
     {
       "name": "Chianti (trocken)",
@@ -169,9 +203,13 @@
       "hidden": false,
       "name_en": "Chianti (dry)",
       "name_nl": "Chianti (droog)",
+      "name_pl": "Chianti (wytrawne)",
+      "name_cs": "Chianti (suché)",
       "group": "Offene Rotweine",
       "group_en": "Red wine by the glass",
-      "group_nl": "Rode wijn per glas"
+      "group_nl": "Rode wijn per glas",
+      "group_pl": "Wina czerwone na kieliszki",
+      "group_cs": "Červená vína rozlévaná"
     },
     {
       "name": "Lambrusco",
@@ -189,9 +227,13 @@
       "hidden": false,
       "name_en": "Lambrusco",
       "name_nl": "Lambrusco",
+      "name_pl": "Lambrusco",
+      "name_cs": "Lambrusco",
       "group": "Offene Rotweine",
       "group_en": "Red wine by the glass",
-      "group_nl": "Rode wijn per glas"
+      "group_nl": "Rode wijn per glas",
+      "group_pl": "Wina czerwone na kieliszki",
+      "group_cs": "Červená vína rozlévaná"
     },
     {
       "name": "Valpolicella (trocken)",
@@ -209,9 +251,13 @@
       "hidden": false,
       "name_en": "Valpolicella (dry)",
       "name_nl": "Valpolicella (droog)",
+      "name_pl": "Valpolicella (wytrawne)",
+      "name_cs": "Valpolicella (suché)",
       "group": "Offene Rotweine",
       "group_en": "Red wine by the glass",
-      "group_nl": "Rode wijn per glas"
+      "group_nl": "Rode wijn per glas",
+      "group_pl": "Wina czerwone na kieliszki",
+      "group_cs": "Červená vína rozlévaná"
     },
     {
       "name": "Zweigelt Classic",
@@ -227,9 +273,13 @@
       "hidden": false,
       "name_en": "Zweigelt Classic",
       "name_nl": "Zweigelt Classic",
+      "name_pl": "Zweigelt Classic",
+      "name_cs": "Zweigelt Classic",
       "group": "Flaschenweine rot",
       "group_en": "Red wine by the bottle",
-      "group_nl": "Rode wijn per fles"
+      "group_nl": "Rode wijn per fles",
+      "group_pl": "Wina czerwone w butelkach",
+      "group_cs": "Červená vína lahvová"
     },
     {
       "name": "Valpolicella",
@@ -245,9 +295,13 @@
       "hidden": false,
       "name_en": "Valpolicella",
       "name_nl": "Valpolicella",
+      "name_pl": "Valpolicella",
+      "name_cs": "Valpolicella",
       "group": "Flaschenweine rot",
       "group_en": "Red wine by the bottle",
-      "group_nl": "Rode wijn per fles"
+      "group_nl": "Rode wijn per fles",
+      "group_pl": "Wina czerwone w butelkach",
+      "group_cs": "Červená vína lahvová"
     },
     {
       "name": "Blaufränkischer",
@@ -263,9 +317,13 @@
       "hidden": false,
       "name_en": "Blaufränkisch",
       "name_nl": "Blaufränkisch",
+      "name_pl": "Blaufränkisch",
+      "name_cs": "Blaufränkisch",
       "group": "Flaschenweine rot",
       "group_en": "Red wine by the bottle",
-      "group_nl": "Rode wijn per fles"
+      "group_nl": "Rode wijn per fles",
+      "group_pl": "Wina czerwone w butelkach",
+      "group_cs": "Červená vína lahvová"
     },
     {
       "name": "Chianti",
@@ -281,9 +339,13 @@
       "hidden": false,
       "name_en": "Chianti",
       "name_nl": "Chianti",
+      "name_pl": "Chianti",
+      "name_cs": "Chianti",
       "group": "Flaschenweine rot",
       "group_en": "Red wine by the bottle",
-      "group_nl": "Rode wijn per fles"
+      "group_nl": "Rode wijn per fles",
+      "group_pl": "Wina czerwone w butelkach",
+      "group_cs": "Červená vína lahvová"
     },
     {
       "name": "Laturce Rioja Crianza",
@@ -299,9 +361,13 @@
       "hidden": false,
       "name_en": "Laturce Rioja Crianza",
       "name_nl": "Laturce Rioja Crianza",
+      "name_pl": "Laturce Rioja Crianza",
+      "name_cs": "Laturce Rioja Crianza",
       "group": "Flaschenweine rot",
       "group_en": "Red wine by the bottle",
-      "group_nl": "Rode wijn per fles"
+      "group_nl": "Rode wijn per fles",
+      "group_pl": "Wina czerwone w butelkach",
+      "group_cs": "Červená vína lahvová"
     },
     {
       "name": "Syrah Shiraz",
@@ -317,9 +383,13 @@
       "hidden": false,
       "name_en": "Syrah Shiraz",
       "name_nl": "Syrah Shiraz",
+      "name_pl": "Syrah Shiraz",
+      "name_cs": "Syrah Shiraz",
       "group": "Flaschenweine rot",
       "group_en": "Red wine by the bottle",
-      "group_nl": "Rode wijn per fles"
+      "group_nl": "Rode wijn per fles",
+      "group_pl": "Wina czerwone w butelkach",
+      "group_cs": "Červená vína lahvová"
     },
     {
       "name": "Lambrusco",
@@ -335,9 +405,13 @@
       "hidden": false,
       "name_en": "Lambrusco",
       "name_nl": "Lambrusco",
+      "name_pl": "Lambrusco",
+      "name_cs": "Lambrusco",
       "group": "Flaschenweine rot",
       "group_en": "Red wine by the bottle",
-      "group_nl": "Rode wijn per fles"
+      "group_nl": "Rode wijn per fles",
+      "group_pl": "Wina czerwone w butelkach",
+      "group_cs": "Červená vína lahvová"
     },
     {
       "name": "Hauswein rosé",
@@ -353,9 +427,13 @@
       "hidden": false,
       "name_en": "House rosé wine",
       "name_nl": "Huiswijn rosé",
+      "name_pl": "Wino domowe różowe",
+      "name_cs": "Domácí víno růžové",
       "group": "Flaschenweine rot",
       "group_en": "Red wine by the bottle",
-      "group_nl": "Rode wijn per fles"
+      "group_nl": "Rode wijn per fles",
+      "group_pl": "Wina czerwone w butelkach",
+      "group_cs": "Červená vína lahvová"
     },
     {
       "name": "Hauswein weiß (Grüner Veltliner)",
@@ -373,9 +451,13 @@
       "hidden": false,
       "name_en": "House white wine (Grüner Veltliner)",
       "name_nl": "Huiswijn wit (Grüner Veltliner)",
+      "name_pl": "Wino domowe białe (Grüner Veltliner)",
+      "name_cs": "Domácí víno bílé (Grüner Veltliner)",
       "group": "Offene Weißweine",
       "group_en": "White wine by the glass",
-      "group_nl": "Witte wijn per glas"
+      "group_nl": "Witte wijn per glas",
+      "group_pl": "Wina białe na kieliszki",
+      "group_cs": "Bílá vína rozlévaná"
     },
     {
       "name": "Weißwein (süß, Spätlese)",
@@ -393,9 +475,13 @@
       "hidden": false,
       "name_en": "White wine (sweet, late harvest)",
       "name_nl": "Witte wijn (zoet, late oogst)",
+      "name_pl": "Wino białe (słodkie, późny zbiór)",
+      "name_cs": "Bílé víno (sladké, pozdní sběr)",
       "group": "Offene Weißweine",
       "group_en": "White wine by the glass",
-      "group_nl": "Witte wijn per glas"
+      "group_nl": "Witte wijn per glas",
+      "group_pl": "Wina białe na kieliszki",
+      "group_cs": "Bílá vína rozlévaná"
     },
     {
       "name": "Chardonnay (trocken)",
@@ -413,9 +499,13 @@
       "hidden": false,
       "name_en": "Chardonnay (dry)",
       "name_nl": "Chardonnay (droog)",
+      "name_pl": "Chardonnay (wytrawne)",
+      "name_cs": "Chardonnay (suché)",
       "group": "Offene Weißweine",
       "group_en": "White wine by the glass",
-      "group_nl": "Witte wijn per glas"
+      "group_nl": "Witte wijn per glas",
+      "group_pl": "Wina białe na kieliszki",
+      "group_cs": "Bílá vína rozlévaná"
     },
     {
       "name": "Pinot Grigio (trocken)",
@@ -433,9 +523,13 @@
       "hidden": false,
       "name_en": "Pinot Grigio (dry)",
       "name_nl": "Pinot Grigio (droog)",
+      "name_pl": "Pinot Grigio (wytrawne)",
+      "name_cs": "Pinot Grigio (suché)",
       "group": "Offene Weißweine",
       "group_en": "White wine by the glass",
-      "group_nl": "Witte wijn per glas"
+      "group_nl": "Witte wijn per glas",
+      "group_pl": "Wina białe na kieliszki",
+      "group_cs": "Bílá vína rozlévaná"
     },
     {
       "name": "Grüner Veltliner",
@@ -451,9 +545,13 @@
       "hidden": false,
       "name_en": "Grüner Veltliner",
       "name_nl": "Grüner Veltliner",
+      "name_pl": "Grüner Veltliner",
+      "name_cs": "Grüner Veltliner",
       "group": "Flaschenweine weiß",
       "group_en": "White wine by the bottle",
-      "group_nl": "Witte wijn per fles"
+      "group_nl": "Witte wijn per fles",
+      "group_pl": "Wina białe w butelkach",
+      "group_cs": "Bílá vína lahvová"
     },
     {
       "name": "Chardonnay",
@@ -469,9 +567,13 @@
       "hidden": false,
       "name_en": "Chardonnay",
       "name_nl": "Chardonnay",
+      "name_pl": "Chardonnay",
+      "name_cs": "Chardonnay",
       "group": "Flaschenweine weiß",
       "group_en": "White wine by the bottle",
-      "group_nl": "Witte wijn per fles"
+      "group_nl": "Witte wijn per fles",
+      "group_pl": "Wina białe w butelkach",
+      "group_cs": "Bílá vína lahvová"
     },
     {
       "name": "Pinot Grigio",
@@ -487,9 +589,13 @@
       "hidden": false,
       "name_en": "Pinot Grigio",
       "name_nl": "Pinot Grigio",
+      "name_pl": "Pinot Grigio",
+      "name_cs": "Pinot Grigio",
       "group": "Flaschenweine weiß",
       "group_en": "White wine by the bottle",
-      "group_nl": "Witte wijn per fles"
+      "group_nl": "Witte wijn per fles",
+      "group_pl": "Wina białe w butelkach",
+      "group_cs": "Bílá vína lahvová"
     },
     {
       "name": "Riesling",
@@ -505,9 +611,13 @@
       "hidden": false,
       "name_en": "Riesling",
       "name_nl": "Riesling",
+      "name_pl": "Riesling",
+      "name_cs": "Riesling",
       "group": "Flaschenweine weiß",
       "group_en": "White wine by the bottle",
-      "group_nl": "Witte wijn per fles"
+      "group_nl": "Witte wijn per fles",
+      "group_pl": "Wina białe w butelkach",
+      "group_cs": "Bílá vína lahvová"
     },
     {
       "name": "Prosecco Piccolo",
@@ -523,9 +633,13 @@
       "hidden": false,
       "name_en": "Prosecco piccolo",
       "name_nl": "Prosecco piccolo",
+      "name_pl": "Prosecco piccolo",
+      "name_cs": "Prosecco piccolo",
       "group": "Sekt",
       "group_en": "Sparkling wine",
-      "group_nl": "Mousserende wijn"
+      "group_nl": "Mousserende wijn",
+      "group_pl": "Wino musujące",
+      "group_cs": "Sekt"
     },
     {
       "name": "Prosecco",
@@ -541,9 +655,13 @@
       "hidden": false,
       "name_en": "Prosecco",
       "name_nl": "Prosecco",
+      "name_pl": "Prosecco",
+      "name_cs": "Prosecco",
       "group": "Sekt",
       "group_en": "Sparkling wine",
-      "group_nl": "Mousserende wijn"
+      "group_nl": "Mousserende wijn",
+      "group_pl": "Wino musujące",
+      "group_cs": "Sekt"
     }
   ]
 }

@@ -29,7 +29,7 @@ export default defineConfig({
   integrations: [
     sitemap({
       filter: (page) => !page.includes('/qr'),
-      i18n: { defaultLocale: 'de', locales: { de: 'de-AT', en: 'en', nl: 'nl' } },
+      i18n: { defaultLocale: 'de', locales: { de: 'de-AT', en: 'en', nl: 'nl', pl: 'pl', cs: 'cs' } },
     }),
     ...(isDev ? [react(), keystatic()] : []),
   ],

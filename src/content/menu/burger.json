@@ -2,6 +2,8 @@
   "name": "Burger",
   "name_en": "Burgers",
   "name_nl": "Burgers",
+  "name_pl": "Burgery",
+  "name_cs": "Burgery",
   "order": 60,
   "hidden": false,
   "kind": "food",
@@ -23,7 +25,11 @@
       "name_en": "Crunchy Chicken Burger",
       "description_en": "Chicken, fries, tomatoes, lettuce, onion, ketchup and mayonnaise",
       "name_nl": "Crunchy kipburger",
-      "description_nl": "Kip, friet, tomaten, sla, ui, ketchup en mayonaise"
+      "name_pl": "Crunchy Chicken Burger",
+      "name_cs": "Crunchy Chicken Burger",
+      "description_nl": "Kip, friet, tomaten, sla, ui, ketchup en mayonaise",
+      "description_pl": "Kurczak, frytki, pomidory, sałata, cebula, ketchup i majonez",
+      "description_cs": "Kuřecí maso, hranolky, rajčata, salát, cibule, kečup a majonéza"
     },
     {
       "name": "Cheeseburger",
@@ -41,7 +47,11 @@
       "name_en": "Cheeseburger",
       "description_en": "With fries, tomatoes, lettuce, onion, ketchup and mayonnaise",
       "name_nl": "Cheeseburger",
-      "description_nl": "Met friet, tomaten, sla, ui, ketchup en mayonaise"
+      "name_pl": "Cheeseburger",
+      "name_cs": "Cheeseburger",
+      "description_nl": "Met friet, tomaten, sla, ui, ketchup en mayonaise",
+      "description_pl": "Z frytkami, pomidorami, sałatą, cebulą, ketchupem i majonezem",
+      "description_cs": "S hranolky, rajčaty, salátem, cibulí, kečupem a majonézou"
     },
     {
       "name": "Hamburger",
@@ -59,7 +69,11 @@
       "name_en": "Hamburger",
       "description_en": "With fries, tomatoes, lettuce, onion, ketchup and mayonnaise",
       "name_nl": "Hamburger",
-      "description_nl": "Met friet, tomaten, sla, ui, ketchup en mayonaise"
+      "name_pl": "Hamburger",
+      "name_cs": "Hamburger",
+      "description_nl": "Met friet, tomaten, sla, ui, ketchup en mayonaise",
+      "description_pl": "Z frytkami, pomidorami, sałatą, cebulą, ketchupem i majonezem",
+      "description_cs": "S hranolky, rajčaty, salátem, cibulí, kečupem a majonézou"
     },
     {
       "name": "Venezia Burger",
@@ -79,7 +93,11 @@
       "name_en": "Venezia Burger",
       "description_en": "With fries, bacon, jalapeños, tomatoes, lettuce, onion, ketchup and mayonnaise",
       "name_nl": "Venezia burger",
-      "description_nl": "Met friet, spek, jalapeños, tomaten, sla, ui, ketchup en mayonaise"
+      "name_pl": "Venezia Burger",
+      "name_cs": "Venezia Burger",
+      "description_nl": "Met friet, spek, jalapeños, tomaten, sla, ui, ketchup en mayonaise",
+      "description_pl": "Z frytkami, boczkiem, jalapeño, pomidorami, sałatą, cebulą, ketchupem i majonezem",
+      "description_cs": "S hranolky, slaninou, jalapeños, rajčaty, salátem, cibulí, kečupem a majonézou"
     }
   ]
 }

@@ -36,7 +36,7 @@ const hasVegan = menu.some((c) => c.dishes.some((d) => d.tags?.includes('vegan')
         <label for="menu-search" class="sr-only">{t('menu.searchLabel')}</label>
         <input id="menu-search" type="search" placeholder={t('menu.search')} autocomplete="off" enterkeyhint="search" />
       </div>
-      <div class="chips" role="group" aria-label="Filter">
+      <div class="chips" role="group" aria-label={t('menu.filter.label')}>
         <button type="button" class="chip" data-filter="vegetarian" aria-pressed="false"><Icon name="leaf" />{t('menu.filter.vegetarian')}</button>
         {hasVegan && <button type="button" class="chip" data-filter="vegan" aria-pressed="false"><Icon name="leaf" />{t('menu.filter.vegan')}</button>}
         <button type="button" class="chip" data-filter="spicy" aria-pressed="false"><Icon name="chili" />{t('menu.filter.spicy')}</button>
