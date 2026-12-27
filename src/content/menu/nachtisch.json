@@ -81,11 +81,11 @@
       "name_en": "Heisse Liebe",
       "description_en": "Delicious vanilla ice cream topped with warm, marinated raspberries and finished with whipped cream.",
       "name_nl": "Heisse Liebe",
-      "name_pl": "",
-      "name_cs": "",
+      "name_pl": "Heisse Liebe",
+      "name_cs": "Heisse Liebe",
       "description_nl": "Heerlijk vanille-ijs overgoten met warme, gemarineerde frambozen en afgewerkt met slagroom.",
-      "description_pl": "",
-      "description_cs": ""
+      "description_pl": "Pyszne lody waniliowe polane ciepłymi, marynowanymi malinami i wykończone bitą śmietaną.",
+      "description_cs": "Lahodná vanilková zmrzlina přelitá teplými marinovanými malinami a zakončená šlehačkou."
     },
     {
       "name": "Kaiserschmarrn",
@@ -214,8 +214,8 @@
       "name_pl": "Strudel jabłkowy z lodami waniliowymi",
       "name_cs": "Jablečný štrúdl s vanilkovou zmrzlinou",
       "description_nl": "Heerlijke appelstrudel gecombineerd met romig vanille-ijs – een waar genot.",
-      "description_cs": "",
-      "description_pl": ""
+      "description_cs": "Lahodný jablečný štrúdl v kombinaci s krémovou vanilkovou zmrzlinou – skutečná pochoutka.",
+      "description_pl": "Pyszny strudel jabłkowy w połączeniu z kremowymi lodami waniliowymi – prawdziwa uczta dla podniebienia."
     },
     {
       "name": "Topfenstrudel",
