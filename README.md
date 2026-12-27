@@ -210,7 +210,7 @@ zeigt sie wie auf GitHub unter `localhost:4321/venezia_test/`.
 ## Qualitätsprüfung (Stand der Auslieferung)
 
 - Lighthouse mobil (simuliertes 4G): **DE 93 · EN 92 · (AR, jetzt NL) 91** Performance (auch unter `/venezia/` gemessen: 93), jeweils **100** Barrierefreiheit, Best Practices, SEO.
-- WhatsApp-Link getestet: `https://wa.me/<nummer>?text=…` mit Name, Personen, Datum (mit Wochentag), Uhrzeit, Anmerkung;
+- WhatsApp-Link getestet: `https://api.whatsapp.com/send?phone=<nummer>&text=…` (nicht wa.me: dessen Weiterleitung zerstört Emojis) mit Name, Personen, Datum (mit Wochentag), Uhrzeit, Anmerkung;
   Sonderzeichen korrekt kodiert; Ruhetage sperren das Formular; Uhrzeiten richten sich nach den Öffnungszeiten.
 - Pflege-Test im Admin: Preis geändert, Foto hochgeladen, gespeichert → sofort auf der Seite sichtbar.
 

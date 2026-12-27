@@ -153,7 +153,8 @@ export function mapsUrl() {
 }
 
 export function whatsappHref(text = '') {
-  return `https://wa.me/${site.whatsapp}${text ? `?text=${encodeURIComponent(text)}` : ''}`;
+  // api.whatsapp.com statt wa.me: die wa.me-Weiterleitung zerstört Emojis im Text
+  return `https://api.whatsapp.com/send?phone=${site.whatsapp}${text ? `&text=${encodeURIComponent(text)}` : ''}`;
 }
 
 export const DAY_ORDER = ['mo', 'tu', 'we', 'th', 'fr', 'sa', 'su'] as const;

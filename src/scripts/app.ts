@@ -50,6 +50,19 @@ function logStat(type: string, data: StatData, hp: string) {
     /* Statistik ist optional – ein Fehler darf den Bestell-/Reservierungsablauf nie stören */
   }
 }
+/**
+ * Öffnet WhatsApp mit fertigem Text.
+ * - Direkt api.whatsapp.com statt wa.me: die Weiterleitung von wa.me zerstört Emojis (👤 → �).
+ * - window.open OHNE 'noopener': nur so liefert der Browser das Fenster zurück. Mit 'noopener' kommt
+ *   immer null, und die Seite sprang zusätzlich selbst zu WhatsApp. Die Verbindung kappen wir von Hand.
+ * - Nur wenn ein Popup-Blocker das neue Fenster verhindert, öffnet sich WhatsApp im selben Tab.
+ */
+function openWhatsApp(text: string) {
+  const url = `https://api.whatsapp.com/send?phone=${cfg.whatsapp}&text=${encodeURIComponent(text)}`;
+  const win = window.open(url, '_blank');
+  if (win) win.opener = null;
+  else location.href = url;
+}
 const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ------------------------------------------------------------ Hell/Dunkel */
@@ -245,9 +258,7 @@ const closedMessage = (special?: { reason: string }, tooLate = false) =>
       date: dateText, time: String(data.get('time')), items: '', total: '',
       iso: String(data.get('date') || ''), persons: String(data.get('persons') || ''), mode: 'table',
     }, String(data.get('website') || ''));
-    const url = `https://wa.me/${cfg.whatsapp}?text=${encodeURIComponent(text)}`;
-    const win = window.open(url, '_blank', 'noopener');
-    if (!win) location.href = url;
+    openWhatsApp(text);
     dialog.close();
   });
 })();
@@ -457,9 +468,7 @@ const closedMessage = (special?: { reason: string }, tooLate = false) =>
       date: dateText, time: time.value, items: itemsFlat, total: money.format(total()),
       iso: date.value, persons: mode() === 'dinein' ? String(data.get('persons') || '') : '', mode: mode(),
     }, String(data.get('website') || ''));
-    const url = `https://wa.me/${cfg.whatsapp}?text=${encodeURIComponent(text)}`;
-    const win = window.open(url, '_blank', 'noopener');
-    if (!win) location.href = url;
+    openWhatsApp(text);
     // Warenkorb erst leeren, wenn der Gast es bestätigt (falls WhatsApp nicht gesendet wurde)
     main.hidden = true;
     done.hidden = false;
